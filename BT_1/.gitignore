@@ -1,0 +1,5 @@
+# loai bo cac file va thu muc khong can thiet
+# Thu muc log
+logs/
+*.log  
+/node_modules
